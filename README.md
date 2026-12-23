@@ -1,16 +1,13 @@
-## Hi there 👋
+# Greetings, I'm MoniqueG23043 💡
 
-<!--
-**MoniqueG23043/MoniqueG23043** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer who enjoys piano and drones
 
-Here are some ideas to get you started:
+Ship small, ship often. Technical writer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Off-screen:** Enjoys drums. A firm believer in good documentation.
+
+**Toolbox:** Scala, Julia, Kotlin, R, C++, SQL & PostgreSQL
+
+**Quick intro:** Test automation engineer · Zig.
+
+Thanks for reading — feel free to look around.
